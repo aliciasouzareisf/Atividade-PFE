@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* centraliza horizontal */
+    justify-content: center;  /* centraliza vertical */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    margin-bottom: 15px;
+}
+
+header h1 {
+    text-align: center;
+    color: #222;
+}
+ 
+/* Card (quadrinho) */
+main {
+    background-color: #bfc9cd;
+    padding: 50px;
+    width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+/* Produto */
+.produto {
+    text-align: center;
+}
+
+/* Imagem do produto */
+.imagem-produto {
+    display: block;          /* permite centralização */
+    width: 300px;            /* diminui o tamanho */
+    height: auto;            /* mantém proporção */
+    margin: 20px auto;       /* centraliza horizontalmente */
+    border-radius: 8px;
+}
+
+/* Texto do produto */
+.produto h2 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.produto p {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.produto hr {
+    margin: 15px 0;
+}
+
+/* Valores finais */
+.produto h3 {
+    margin-top: 10px;
+    color: #000;
+}
